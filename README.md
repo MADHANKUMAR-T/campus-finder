@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Campus Finder — Smart Campus Lost & Found Platform
 
 Campus Finder is a full-stack Lost & Found web application for college campuses. Students, faculty, and staff can report lost items, upload found items with three custom ownership verification questions, match lost reports automatically, and safely reveal finder contact details only after server-side verification succeeds.
@@ -110,3 +111,7 @@ node backend/src/seed/seedData.js --force
 - Verification answers are normalized, HMAC-SHA256 hashed per item and question index, and compared with `crypto.timingSafeEqual`.
 - Failed attempts never disclose which individual question was wrong, are rate-limited, and trigger a temporary lockout after 5 failures.
 - Successful verification issues a short-lived, server-persisted verification grant checked before revealing contact info or creating a claim.
+=======
+# campus-finder
+Campus Lost and Found Platform
+>>>>>>> cd99d13d14d19a63110963ec83d3612454fcf4fc
