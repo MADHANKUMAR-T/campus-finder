@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.cache
+backend/.cache
+backend/.env
+frontend/.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/seed-*.svg
+.DS_Store

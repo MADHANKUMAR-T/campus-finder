@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" rx="24" fill="url(#g)"/>
+  <circle cx="670" cy="110" r="140" fill="#34D399" opacity="0.12"/>
+  <circle cx="130" cy="460" r="120" fill="#34D399" opacity="0.1"/>
+  <rect x="290" y="120" width="220" height="220" rx="40" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <g transform="translate(340, 170) scale(5)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="5" width="16" height="14" rx="5"/><path d="M4 11h16"/><circle cx="12" cy="14" r="1"/>
+  </g>
+  <text x="400" y="405" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">Wireless Earbuds Charging Case</text>
+  <text x="400" y="445" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#CBD5E1" text-anchor="middle">Auditorium • Row G</text>
+</svg>
